@@ -1,11 +1,23 @@
-|&nbsp;&nbsp;&nbsp;[Home](https://gitlab.lnu.se/1dv612/student/nt222fc/assignment/-/wikis/Home)&nbsp;&nbsp;&nbsp;
-|&nbsp;&nbsp;&nbsp;[Previous Page](https://gitlab.lnu.se/1dv612/student/nt222fc/assignment/-/wikis/Server-side-Framework-Selection)&nbsp;&nbsp;&nbsp;
-|&nbsp;&nbsp;&nbsp;[Next Page](https://gitlab.lnu.se/1dv612/student/nt222fc/assignment/-/wikis/Client-side-Framework-Selection)&nbsp;&nbsp;&nbsp;|
+|&nbsp;&nbsp;&nbsp;[Home](https://github.com/niall-thurrat/myhub/wiki/Home)&nbsp;&nbsp;&nbsp;
+|&nbsp;&nbsp;&nbsp;[Previous Page](https://github.com/niall-thurrat/myhub/wiki/Server-side-Framework-Selection)&nbsp;&nbsp;&nbsp;
+|&nbsp;&nbsp;&nbsp;[Next Page](https://github.com/niall-thurrat/myhub/wiki/Client-side-Framework-Selection)&nbsp;&nbsp;&nbsp;|
 <br/><br/>
 
 ----
 
-[[_TOC_]]
+**Table of Contents**  
+- [What are the pros and cons of using a client-side framework in your course assignment stack?](#what-are-the-pros-and-cons-of-using-a-client-side-framework-in-your-course-assignment-stack-)  
+  * [The pros](#the-pros)  
+      - [Guards against ‘Spagetti Code’](#guards-against--spagetti-code-)  
+      - [More responsive](#more-responsive)  
+      - [Gain experience and learn](#gain-experience-and-learn)  
+  * [The cons](#the-cons)  
+      - [Unnecessary complexity for simple apps](#unnecessary-complexity-for-simple-apps)  
+- [What can Service Workers do for your application in the course assignment?](#what-can-service-workers-do-for-your-application-in-the-course-assignment-)  
+      - [Improved performance](#improved-performance)  
+      - [Better offline handling](#better-offline-handling)  
+      - [A base for advanced features](#a-base-for-advanced-features)  
+- [Reference List](#reference-list)  
 
 <br/>
 
@@ -72,6 +84,6 @@ Service workers can intercept requests and use cached data to form responses bef
 
 
 <br/><br/>
-|&nbsp;&nbsp;&nbsp;[Home](https://gitlab.lnu.se/1dv612/student/nt222fc/assignment/-/wikis/Home)&nbsp;&nbsp;&nbsp;
-|&nbsp;&nbsp;&nbsp;[Previous Page](https://gitlab.lnu.se/1dv612/student/nt222fc/assignment/-/wikis/Server-side-Framework-Selection)&nbsp;&nbsp;&nbsp;
-|&nbsp;&nbsp;&nbsp;[Next Page](https://gitlab.lnu.se/1dv612/student/nt222fc/assignment/-/wikis/Client-side-Framework-Selection)&nbsp;&nbsp;&nbsp;|
+|&nbsp;&nbsp;&nbsp;[Home](https://github.com/niall-thurrat/myhub/wiki/Home)&nbsp;&nbsp;&nbsp;
+|&nbsp;&nbsp;&nbsp;[Previous Page](https://github.com/niall-thurrat/myhub/wiki/Server-side-Framework-Selection)&nbsp;&nbsp;&nbsp;
+|&nbsp;&nbsp;&nbsp;[Next Page](https://github.com/niall-thurrat/myhub/wiki/Client-side-Framework-Selection)&nbsp;&nbsp;&nbsp;|

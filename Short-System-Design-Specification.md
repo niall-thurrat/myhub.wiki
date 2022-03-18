@@ -1,26 +1,43 @@
-|&nbsp;&nbsp;&nbsp;[Home](https://gitlab.lnu.se/1dv612/student/nt222fc/assignment/-/wikis/Home)&nbsp;&nbsp;&nbsp;
-|&nbsp;&nbsp;&nbsp;[Previous Page](https://gitlab.lnu.se/1dv612/student/nt222fc/assignment/-/wikis/Client-side-Framework-Selection)&nbsp;&nbsp;&nbsp;
+|&nbsp;&nbsp;&nbsp;[Home](https://github.com/niall-thurrat/myhub/wiki/Home)&nbsp;&nbsp;&nbsp;
+|&nbsp;&nbsp;&nbsp;[Previous Page](https://github.com/niall-thurrat/myhub/wiki/Client-side-Framework-Selection)&nbsp;&nbsp;&nbsp;
 <br/><br/>
 
 ----
 
-[[_TOC_]]
-
+**Table of Contents**  
+- [System design](#system-design)  
+    + [Selected architecture pattern](#selected-architecture-pattern)  
+    + [Overall system diagram](#overall-system-diagram)  
+    + [Communication between subsystems](#communication-between-subsystems)  
+    + [User Interaction with subsystems](#user-interaction-with-subsystems)  
+- [Server design](#server-design)  
+    + [Selected Server-side Framework](#selected-server-side-framework)  
+    + [Server-side subsystem diagram](#server-side-subsystem-diagram)  
+    + [Server-side persistent data table](#server-side-persistent-data-table)  
+    + [Dashboard data flow diagram](#dashboard-data-flow-diagram)  
+    + [Notification data flow diagram](#notification-data-flow-diagram)  
+- [Client design](#client-design)  
+    + [Selected Client-side Framework](#selected-client-side-framework)  
+    + [Client-side subsystem diagram](#client-side-subsystem-diagram)  
+    + [GitLab OAuth2 sign-in flow](#gitlab-oauth2-sign-in-flow)  
+    + [Client-side persistent data](#client-side-persistent-data)  
+- [Alternative design ideas](#alternative-design-ideas)  
+- [Reference List](#reference-list)  
 <br/>
 
 
 
 # System design
-This section builds on the myHub system design that was drafted in preparation for the [A01 seminar 1]( https://gitlab.lnu.se/1dv612/content/coursematerial/-/blob/master/seminar/S01_Web-application-architectures.md). Here you will find high-level diagrams and descriptions of the system as a whole. Following sections will take a more in-depth look at the server-side and client-side sub-systems.
+This section builds on the myHub system design that was drafted in preparation for the A01 seminar 1. Here you will find high-level diagrams and descriptions of the system as a whole. Following sections will take a more in-depth look at the server-side and client-side sub-systems.
 
 
 ### Selected architecture pattern
-I have decided to use a [layered architecture](https://gitlab.lnu.se/1dv612/student/nt222fc/assignment/-/wikis/Architecture-Patterns) for the myHub web application. See the [Architecture Selection](https://gitlab.lnu.se/1dv612/student/nt222fc/assignment/-/wikis/Architecture-Selection) page in the Technical Pre-study for detailed info regarding this decision.
+I have decided to use a [layered architecture](https://github.com/niall-thurrat/myhub/wiki/Architecture-Patterns) for the myHub web application. See the [Architecture Selection](https://github.com/niall-thurrat/myhub/wiki/Architecture-Selection) page in the Technical Pre-study for detailed info regarding this decision.
 
 
 ### Overall system diagram
 
-![myHub_overall_system_diagram](uploads/850a9bfe893ed3cdaa07f6e3ffdb319b/myHub_overall_system_diagram.png)
+![myHub_overall_system_diagram](https://github.com/niall-thurrat/myhub/wiki/images/myHub_overall_system_diagram.png)
 _Fig.1  A picture describing the myHub web application and its environment_
 <br/><br/>
 
@@ -64,17 +81,17 @@ A browser is used to display myHub client’s content using HTTP. myHub’s Reac
 
 
 # Server design
-This section builds on the myHub server-side design that was drafted in preparation for the [A01 seminar 2](https://gitlab.lnu.se/1dv612/content/coursematerial/-/blob/master/seminar/S02_Server-side-web-application.md). Here you will find diagrams and descriptions of server-side sub-systems. Client-side sub-systems are discussed in detail in the following section.
+This section builds on the myHub server-side design that was drafted in preparation for the A01 seminar 2. Here you will find diagrams and descriptions of server-side sub-systems. Client-side sub-systems are discussed in detail in the following section.
 
 ### Selected Server-side Framework
-I have decided to use [node.js](https://nodejs.org/en/) with [Express](https://expressjs.com/) for myHub’s server-side framework. See the [Server-side Framework Selection](https://gitlab.lnu.se/1dv612/student/nt222fc/assignment/-/wikis/Server-side-Framework-Selection) page in the Technical Pre-study for detailed info regarding this decision.
+I have decided to use [node.js](https://nodejs.org/en/) with [Express](https://expressjs.com/) for myHub’s server-side framework. See the [Server-side Framework Selection](https://github.com/niall-thurrat/myhub/wiki/Server-side-Framework-Selection) page in the Technical Pre-study for detailed info regarding this decision.
 <br/><br/>
 
 
 
 ### Server-side subsystem diagram
 
-![server-side_package_diagram](uploads/ac55d5a1e3333025efce176965de5a6e/server-side_package_diagram.png)
+![server-side_package_diagram](https://github.com/niall-thurrat/myhub/wiki/images/server-side_package_diagram.png)
 _Fig.2 A package diagram showing grouped processes within myHub’s server-side sub-system as well as associations between these and with other sub-systems_
 <br/><br/>
 
@@ -125,7 +142,7 @@ Below I list persistent data that I plan to access with myHub’s web server.
 
 ### Dashboard data flow diagram
 
-![Dashboard_data_flow](uploads/27d6c3c48ce482a9bf13c334c291f87c/Dashboard_data_flow.png)
+![Dashboard_data_flow](https://github.com/niall-thurrat/myhub/wiki/images/Dashboard_data_flow.png)
 _Fig.3 A diagram showing how data flows through the server-side sub-system when requests are received from myHub client to update group dashboard and settings data_
 <br/><br/>
 
@@ -148,7 +165,7 @@ _Fig.3 A diagram showing how data flows through the server-side sub-system when 
 
 ### Notification data flow diagram
 
-![Notification_data_flow](uploads/82f8d970c466eda60f18801ed54cf73a/Notification_data_flow.png)
+![Notification_data_flow](https://github.com/niall-thurrat/myhub/wiki/images/Notification_data_flow.png)
 _Fig.4 A diagram showing how data flows through the server-side sub-system when webhooks are received and trigger notications_
 <br/><br/>
 
@@ -169,19 +186,19 @@ _Fig.4 A diagram showing how data flows through the server-side sub-system when 
 
 
 # Client design
-This section builds on the myHub client-side design that was drafted in preparation for the [A01 seminar 3](https://gitlab.lnu.se/1dv612/content/coursematerial/-/blob/master/seminar/S03_Client-side-web-application.md). Here you will find diagrams and descriptions of the client-side sub-system.
+This section builds on the myHub client-side design that was drafted in preparation for the A01 seminar 3. Here you will find diagrams and descriptions of the client-side sub-system.
 <br/><br/>
 
 
 ### Selected Client-side Framework
-I have decided to use [React](https://reactjs.org/) for myHub’s client-side framework. See the [Clinet-side Framework Selection](https://gitlab.lnu.se/1dv612/student/nt222fc/assignment/-/wikis/Server-side-Framework-Selection) page in the Technical Pre-study for detailed info regarding this decision.
+I have decided to use [React](https://reactjs.org/) for myHub’s client-side framework. See the [Clinet-side Framework Selection](https://github.com/niall-thurrat/myhub/wiki/Server-side-Framework-Selection) page in the Technical Pre-study for detailed info regarding this decision.
 <br/><br/>
 
 
 
 ### Client-side subsystem diagram
 
-![myHub_client_subsystem_diagram](uploads/2bc024b7fb453086940cedb1b7f5a440/myHub_client_subsystem_diagram.png)
+![myHub_client_subsystem_diagram](https://github.com/niall-thurrat/myhub/wiki/images/myHub_client_subsystem_diagram.png)
 _Fig.5 Diagram showing the elements used by the myHub React client when a user interacts with it in the browser_
 <br/><br/>
 
@@ -199,7 +216,7 @@ _Fig.5 Diagram showing the elements used by the myHub React client when a user i
 ### GitLab OAuth2 sign-in flow
 myHub makes use of GitLabs own OAuth2 service to make use of this robust security feature [1] and to remove the responsibility of handling authentication on myHub’s web server. Fig.6 below illustrates a typical sign-in process resulting in a user being able to access their resources at myHub.
 
-![GitLab_authentication_diagram](uploads/8efc6f456d68aad234ad14daae97d381/GitLab_authentication_diagram.png)
+![GitLab_authentication_diagram](https://github.com/niall-thurrat/myhub/wiki/images/GitLab_authentication_diagram.png)
 _Fig.6 Work flow showing successful user sign-in and resource request_
 <br/><br/>
 
@@ -219,7 +236,7 @@ The client uses local storage in the browser to store Access Tokens for authenti
 
 
 # Alternative design ideas
-[Five architecture patterns](https://gitlab.lnu.se/1dv612/student/nt222fc/assignment/-/wikis/Architecture-Patterns) have been considered in this project. Reasoning made for not selecting architectures other than that used (the layered architecture) can be found in the [Architecture Selection](https://gitlab.lnu.se/1dv612/student/nt222fc/assignment/-/wikis/Architecture-Selection) page. You can also check out the [Server-side Framework Selection](https://gitlab.lnu.se/1dv612/student/nt222fc/assignment/-/wikis/Server-side-Framework-Selection) and [Client-side Framework Selection](https://gitlab.lnu.se/1dv612/student/nt222fc/assignment/-/wikis/Client-side-Framework-Selection) pages for more info about other frameworks considered for myHub web app during the Technical Pre-study.
+[Five architecture patterns](https://github.com/niall-thurrat/myhub/wiki/Architecture-Patterns) have been considered in this project. Reasoning made for not selecting architectures other than that used (the layered architecture) can be found in the [Architecture Selection](https://github.com/niall-thurrat/myhub/wiki/Architecture-Selection) page. You can also check out the [Server-side Framework Selection](https://github.com/niall-thurrat/myhub/wiki/Server-side-Framework-Selection) and [Client-side Framework Selection](https://github.com/niall-thurrat/myhub/wiki/Client-side-Framework-Selection) pages for more info about other frameworks considered for myHub web app during the Technical Pre-study.
 <br/><br/>
 
 
@@ -234,5 +251,5 @@ The client uses local storage in the browser to store Access Tokens for authenti
 
 
 <br/><br/>
-|&nbsp;&nbsp;&nbsp;[Home](https://gitlab.lnu.se/1dv612/student/nt222fc/assignment/-/wikis/Home)&nbsp;&nbsp;&nbsp;
-|&nbsp;&nbsp;&nbsp;[Previous Page](https://gitlab.lnu.se/1dv612/student/nt222fc/assignment/-/wikis/S03-Task-1)&nbsp;&nbsp;&nbsp;
+|&nbsp;&nbsp;&nbsp;[Home](https://github.com/niall-thurrat/myhub/wiki/Home)&nbsp;&nbsp;&nbsp;
+|&nbsp;&nbsp;&nbsp;[Previous Page](https://github.com/niall-thurrat/myhub/wiki/Client-side-Framework-Selection)&nbsp;&nbsp;&nbsp;

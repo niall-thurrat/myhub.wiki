@@ -1,11 +1,26 @@
-|&nbsp;&nbsp;&nbsp;[Home](https://gitlab.lnu.se/1dv612/student/nt222fc/assignment/-/wikis/Home)&nbsp;&nbsp;&nbsp;
-|&nbsp;&nbsp;&nbsp;[Previous Page](https://gitlab.lnu.se/1dv612/student/nt222fc/assignment/-/wikis/S03-Task-1-Client-side-Web-App)&nbsp;&nbsp;&nbsp;
-|&nbsp;&nbsp;&nbsp;[Next Page](https://gitlab.lnu.se/1dv612/student/nt222fc/assignment/-/wikis/Short-System-Design-Specification)&nbsp;&nbsp;&nbsp;|
+|&nbsp;&nbsp;&nbsp;[Home](https://github.com/niall-thurrat/myhub/wiki/Home)&nbsp;&nbsp;&nbsp;
+|&nbsp;&nbsp;&nbsp;[Previous Page](https://github.com/niall-thurrat/myhub/wiki/S03-Task-1-Client-side-Web-App)&nbsp;&nbsp;&nbsp;
+|&nbsp;&nbsp;&nbsp;[Next Page](https://github.com/niall-thurrat/myhub/wiki/Short-System-Design-Specification)&nbsp;&nbsp;&nbsp;|
 <br/><br/>
 
 ----
 
-[[_TOC_]]
+**Table of Contents**  
+- [Framework shortlist](#framework-shortlist)  
+- [Why these two?](#why-these-two-)  
+  * [Other considerations](#other-considerations)  
+      - [Angular](#angular)  
+      - [Ember](#ember)  
+      - [Vanilla JavaScript and jQuery](#vanilla-javascript-and-jquery)  
+- [React vs Vue](#react-vs-vue)  
+      - [Speed](#speed)  
+      - [Ease of learning](#ease-of-learning)  
+      - [Support](#support)  
+      - [Documentation](#documentation)  
+      - [Ecosystem simplicity](#ecosystem-simplicity)  
+      - [Sought after by employers](#sought-after-by-employers)  
+- [Final selection](#final-selection)  
+- [Reference List](#reference-list)  
 
 <br/>
 
@@ -21,7 +36,7 @@ I start with a shortlist of frameworks that I seriously consider when making my 
 
 The State of JS [1] website’s Chart Over Time (fig.1) shows JavaScript technologies in the top right quadrant that it marks with an ‘Adopt’ status because it considers them “High usage, high satisfaction. Safe technologies to adopt.” Only front-end frameworks that are included here have been used to form my shortlist above, although other technologies were considered.
 
-![state_of_js_diagram](uploads/c6d08c647c46626656a5d2e57f76ce9d/state_of_js_diagram.png)  
+![state_of_js_diagram](https://github.com/niall-thurrat/myhub/wiki/images/state_of_js_diagram.png)  
 _Fig.1 stateofjs.com’s Changes Over Time chart [1]_
 
 ### Other considerations
@@ -63,7 +78,7 @@ The ecosystem for Vue is simpler according to [6] because “Vue is a standalone
 ##### Sought after by employers
 [3] gives clear data showing that in 2019 React was clearly the most mentioned front-end framework in job postings by employers, as shown below in fig.2. “React strengthened its lead vs last year [2018], while both Angular and jQuery lost ground to Vue [3].” While I am encouraged that Vue is gaining ground, it is clear that React is by far more relevant to employers. 
 
-![job_board_listings_pic](uploads/001dba1de08cfb02ff76fa975f9c8cb0/job_board_listings_pic.png)  
+![job_board_listings_pic](https://github.com/niall-thurrat/myhub/wiki/images/job_board_listings_pic.png)  
 _Fig.2 - Dec 2019 Job Board Listings by UI Framework [3]_
 
 To confirm that this trend still applies today and in my own area, I checked the website of the employment agency Arbetsförmedlingen to see how many postings could be found for both frameworks. Searching by any one or combination of the keywords ‘react.js’, ‘reactjs’ and/or ‘react’ brought up 830 postings, while searching by ‘vue.js’, ‘vuejs’ and/or ‘vue’ brought up 34.
@@ -93,6 +108,6 @@ It is a difficult decision for me to decide between these two frameworks. Vue se
 
 
 <br/><br/>
-|&nbsp;&nbsp;&nbsp;[Home](https://gitlab.lnu.se/1dv612/student/nt222fc/assignment/-/wikis/Home)&nbsp;&nbsp;&nbsp;
-|&nbsp;&nbsp;&nbsp;[Previous Page](https://gitlab.lnu.se/1dv612/student/nt222fc/assignment/-/wikis/S03-Task-1-Client-side-Web-App)&nbsp;&nbsp;&nbsp;
-|&nbsp;&nbsp;&nbsp;[Next Page](https://gitlab.lnu.se/1dv612/student/nt222fc/assignment/-/wikis/Short-System-Design-Specification)&nbsp;&nbsp;&nbsp;|
+|&nbsp;&nbsp;&nbsp;[Home](https://github.com/niall-thurrat/myhub/wiki/Home)&nbsp;&nbsp;&nbsp;
+|&nbsp;&nbsp;&nbsp;[Previous Page](https://github.com/niall-thurrat/myhub/wiki/S03-Task-1-Client-side-Web-App)&nbsp;&nbsp;&nbsp;
+|&nbsp;&nbsp;&nbsp;[Next Page](https://github.com/niall-thurrat/myhub/wiki/Short-System-Design-Specification)&nbsp;&nbsp;&nbsp;|

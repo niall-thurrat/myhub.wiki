@@ -1,11 +1,14 @@
-|&nbsp;&nbsp;&nbsp;[Home](https://gitlab.lnu.se/1dv612/student/nt222fc/assignment/-/wikis/Home)&nbsp;&nbsp;&nbsp;
-|&nbsp;&nbsp;&nbsp;[Previous Page](https://gitlab.lnu.se/1dv612/student/nt222fc/assignment/-/wikis/S02-Task-1-Server-side-Web-App)&nbsp;&nbsp;&nbsp;
-|&nbsp;&nbsp;&nbsp;[Next Page](https://gitlab.lnu.se/1dv612/student/nt222fc/assignment/-/wikis/S03-Task-1-Client-side-Web-App)&nbsp;&nbsp;&nbsp;|
+|&nbsp;&nbsp;&nbsp;[Home](https://github.com/niall-thurrat/myhub/wiki/Home)&nbsp;&nbsp;&nbsp;
+|&nbsp;&nbsp;&nbsp;[Previous Page](https://github.com/niall-thurrat/myhub/wiki/S02-Task-1-Server-side-Web-App)&nbsp;&nbsp;&nbsp;
+|&nbsp;&nbsp;&nbsp;[Next Page](https://github.com/niall-thurrat/myhub/wiki/S03-Task-1-Client-side-Web-App)&nbsp;&nbsp;&nbsp;|
 <br/><br/>
 
 ----
 
-[[_TOC_]]
+**Table of Contents**  
+- [Framework selected](#framework-selected)  
+- [Why Express?](#why-express-)  
+- [Reference List](#reference-list)  
 
 <br/>
 
@@ -20,7 +23,7 @@ My decision for selecting Express has been a fairly simple one. The four main fa
 
 The State of JS [1] website’s Chart Over Time (fig.1) shows JavaScript technologies in the top right quadrant that it marks with an ‘Adopt’ status because it considers them “High usage, high satisfaction. Safe technologies to adopt.” The only back-end framework that is included here is express. It is very important to me that I use an established technology which has high usage in industry and high satisfaction amongst users.
  
-![state_of_js_diagram](https://github.com/niall-thurrat/myhub/wiki/images/state_of_js_diagram.png)
+![state_of_js_diagram](https://github.com/niall-thurrat/myhub/wiki/images/state_of_js_diagram.png)  
 _Fig.1 stateofjs.com’s Changes Over Time chart [1]_
 
 **2) Build on current knowledge and skills**
@@ -43,6 +46,6 @@ Given my experience of using Express, I want to design a more ambitious app than
 
 
 <br/><br/>
-|&nbsp;&nbsp;&nbsp;[Home](https://gitlab.lnu.se/1dv612/student/nt222fc/assignment/-/wikis/Home)&nbsp;&nbsp;&nbsp;
-|&nbsp;&nbsp;&nbsp;[Previous Page](https://gitlab.lnu.se/1dv612/student/nt222fc/assignment/-/wikis/S02-Task-1-Server-side-Web-App)&nbsp;&nbsp;&nbsp;
-|&nbsp;&nbsp;&nbsp;[Next Page](https://gitlab.lnu.se/1dv612/student/nt222fc/assignment/-/wikis/S03-Task-1-Client-side-Web-App)&nbsp;&nbsp;&nbsp;|
+|&nbsp;&nbsp;&nbsp;[Home](https://github.com/niall-thurrat/myhub/wiki/Home)&nbsp;&nbsp;&nbsp;
+|&nbsp;&nbsp;&nbsp;[Previous Page](https://github.com/niall-thurrat/myhub/wiki/S02-Task-1-Server-side-Web-App)&nbsp;&nbsp;&nbsp;
+|&nbsp;&nbsp;&nbsp;[Next Page](https://github.com/niall-thurrat/myhub/wiki/S03-Task-1-Client-side-Web-App)&nbsp;&nbsp;&nbsp;|
